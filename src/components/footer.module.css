@@ -1,0 +1,18 @@
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+    font-size: 18px;
+    padding: 20px 50px;
+    background-color: #ffcb05;
+}
+
+.imagem {
+    display: flex;
+    align-items: center;
+}
+
+.imagem p{
+    margin-left: 10px;
+}
